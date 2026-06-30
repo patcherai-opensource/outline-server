@@ -2838,7 +2838,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bull-board/api@npm:6.15.0, @bull-board/api@npm:^6.7.10":
+"@bull-board/api@npm:6.15.0":
   version: 6.15.0
   resolution: "@bull-board/api@npm:6.15.0"
   dependencies:
@@ -2846,6 +2846,17 @@ __metadata:
   peerDependencies:
     "@bull-board/ui": 6.15.0
   checksum: 10c0/458bad6406be4c9a7d773cad82c186eeb59c32301b32176dc5732e56eee8941a6fb96a2585557d6a0932896411430b3b68e5f11e21fb4a6307d9a1ac384cad32
+  languageName: node
+  linkType: hard
+
+"@bull-board/api@npm:^6.21.3":
+  version: 6.21.3
+  resolution: "@bull-board/api@npm:6.21.3"
+  dependencies:
+    redis-info: "npm:^3.1.0"
+  peerDependencies:
+    "@bull-board/ui": 6.21.3
+  checksum: 10c0/34604a87d4bebbe37be36afa85634bce0c5e79ce7e887b866edc167654da55f965f483312fe5751c7d3022cb632ee6c78f1b6638350029b6cb9d86b63f5b0d40
   languageName: node
   linkType: hard
 
@@ -17280,7 +17291,7 @@ __metadata:
     "@babel/preset-react": "npm:^7.28.5"
     "@babel/preset-typescript": "npm:^7.28.5"
     "@benrbray/prosemirror-math": "npm:^0.2.2"
-    "@bull-board/api": "npm:^6.7.10"
+    "@bull-board/api": "npm:^6.21.3"
     "@bull-board/koa": "npm:^6.13.0"
     "@css-inline/css-inline-wasm": "npm:^0.18.0"
     "@dnd-kit/core": "npm:^6.3.1"
